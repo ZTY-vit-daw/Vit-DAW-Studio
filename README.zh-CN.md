@@ -105,16 +105,12 @@ Vit 是硕士学位论文《人工智能数字音频工作站Vit的开发实践�
 ## 架构一览
 
 ```mermaid
-flowchart TB
-    subgraph A["智能体（Go）"]
-        O["对话编排与规划"] --> P["观察层：按任务取得工程与声音的观察"]
-        O --> X["执行协调：权限 · CAS · 幂等 · 回读"]
-    end
-    U["创作者"] --> W["VitShell 主窗<br/>对话流 · 启动台 · 工程历史"]
-    W <-->|"HTTP"| A
-    A <-->|"ZMQ"| K["音频内核（C++，Tracktion Engine / JUCE）<br/>工程状态 · 音频引擎 · VST3 宿主"]
+flowchart LR
+    U["创作者"] --> W["VitShell 主窗<br/>对话流 · 启动台<br/>工程历史"]
+    W <-->|"HTTP"| A["智能体（Go）<br/>对话编排与规划<br/>观察层 · 执行协调<br/>权限 · CAS · 幂等"]
+    A <-->|"ZMQ"| K["音频内核（C++）<br/>Tracktion Engine / JUCE<br/>工程状态 · 音频引擎<br/>VST3 宿主"]
     A <-->|"UDP"| D["DAW 前端（Godot）<br/>轨道 · 片段 · 时间线"]
-    O <--> L["语言模型服务<br/>用户自配 API"]
+    A <--> L["语言模型服务<br/>用户自配 API"]
     K <--> D
 ```
 
