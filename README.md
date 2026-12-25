@@ -114,13 +114,12 @@ Full steps, self-check and port requirements: [quick start](docs/quickstart.zh-C
 
 ```mermaid
 flowchart TB
-    U["Creator"] --> W
-    W["VitShell main window<br/>conversation view · start page · project history"] <-->|"HTTP"| A
     subgraph A["Agent (Go)"]
-        direction TB
         O["conversation orchestration and planning"] --> P["observation layer: project and audio observations, taken per task"]
         O --> X["execution coordination: permissions · CAS · idempotency · readback"]
     end
+    U["Creator"] --> W["VitShell main window<br/>conversation view · start page · project history"]
+    W <-->|"HTTP"| A
     A <-->|"ZMQ"| K["audio engine (C++, Tracktion Engine / JUCE)<br/>project state · audio engine · VST3 host"]
     A <-->|"UDP"| D["DAW front end (Godot)<br/>tracks · clips · timeline"]
     O <--> L["language-model service<br/>user-configured API"]
