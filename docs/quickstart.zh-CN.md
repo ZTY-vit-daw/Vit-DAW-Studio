@@ -1,6 +1,6 @@
 # 快速上手（Vit DAW Edu 1.2）
 
-适用于安装包 `Vit_DAW_Edu_1.2_Setup.exe`。Windows 安装包尚未公开发布。
+适用于安装包 `Vit_DAW_Edu_1.2_Setup.exe`，可从 [Release v1.2.0](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0) 下载。
 
 ## 系统要求
 

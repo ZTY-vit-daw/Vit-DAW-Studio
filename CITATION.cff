@@ -1,4 +1,4 @@
-# 引用元数据。署名、版本号、发布日期与许可由作者确认后生效。
+# 引用元数据。
 cff-version: 1.2.0
 message: >-
   If you use Vit DAW in your work, please cite it using the
@@ -9,6 +9,9 @@ authors:
   - family-names: "Zhang"
     given-names: "Tongyue"
     affiliation: "Sichuan Conservatory of Music"
+identifiers:
+  - type: url
+    value: "https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0"
 repository-code: "https://github.com/ZTY-vit-daw/Vit-DAW-Studio"
 abstract: >-
   Vit DAW is an AI digital audio workstation in which the agent and
@@ -21,9 +24,6 @@ keywords:
   - "AI agent"
   - "music production"
   - "human-AI collaboration"
-# 发布时填写，例如 "1.2.0"：
-# version:
-# 发布当天填写，格式为 YYYY-MM-DD：
-# date-released:
-# 使用条款确定后填写 SPDX 标识：
-# license:
+version: "1.2.0"
+date-released: "2026-12-25"
+license: "AGPL-3.0-or-later"

@@ -2,7 +2,7 @@
 
 本文件只记录公开发布的版本。
 
-## 1.2.0（未发布）
+## [1.2.0] - 2026-12-25
 
 首个公开版本，对应研发基线 `eacaacad5`（2026-12-06）与 DAW 前端 `f3b410c`。
 
@@ -25,3 +25,5 @@
 - A/B 试听后停在等待状态，后续消息被吞掉
 
 详见[发行说明](docs/release-notes-1.2.0.zh-CN.md)。
+
+[1.2.0]: https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0

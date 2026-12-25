@@ -78,7 +78,13 @@ Vit 是硕士学位论文《人工智能数字音频工作站Vit的开发实践�
 
 ## 下载
 
-**Vit DAW Edu 1.2** 的 Windows x64 安装包尚未公开发布。
+**Vit DAW Edu 1.2.0** · Windows x64
+
+| | |
+|---|---|
+| 安装包 | `Vit_DAW_Edu_1.2_Setup.exe`（1,030,247,470 字节，约 982 MiB） |
+| SHA256 | `63135a94d2b0c85cd5912390c25b1e4da37223b8c2c6f450ad79a6eb179806d8` |
+| 下载 | [GitHub Release v1.2.0](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0)，内含安装包、对应源码、许可文本和校验文件 |
 
 - **系统要求**：Windows 10（1809 及以上）或 Windows 11，x64。安装与卸载需要管理员权限。
 - **随包提供**：课例“旋律写作”、示例工程、Godot 运行时和随包音源，不需要另装 Godot。
@@ -130,7 +136,7 @@ Vit 由张彤悦自主设计与开发。张彤悦是四川音乐学院音乐工�
 
 软件：
 
-> 张彤悦. Vit DAW[CP/OL]. https://github.com/ZTY-vit-daw/Vit-DAW-Studio
+> 张彤悦. Vit DAW: 版本 1.2.0[CP/OL]. 2026. https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0
 
 学位论文《人工智能数字音频工作站Vit的开发实践》的引用信息将在定稿后补充。
 
@@ -138,7 +144,9 @@ Vit 由张彤悦自主设计与开发。张彤悦是四川音乐学院音乐工�
 @software{zhang_vit_daw,
   author  = {Zhang, Tongyue},
   title   = {Vit DAW},
-  url     = {https://github.com/ZTY-vit-daw/Vit-DAW-Studio}
+  year    = {2026},
+  version = {1.2.0},
+  url     = {https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0}
 }
 ```
 

@@ -1,21 +1,36 @@
-# Vit DAW Edu 1.2.0 发行说明
+# Vit DAW Edu 1.2.0
 
-首个公开版本。状态：待发布，安装包尚未公开。
+首个公开版本。
+
+## 下载
+
+| 文件 | 说明 |
+|---|---|
+| `Vit_DAW_Edu_1.2_Setup.exe` | Windows x64 安装包，1,030,247,470 字节（约 982 MiB） |
+| `Vit_DAW_Edu_1.2.0_source-main_eacaacad5.zip` | 对应源码：主仓，含智能体、音频内核、扩展与打包脚本 |
+| `Vit_DAW_Edu_1.2.0_source-frontend_f3b410c.zip` | 对应源码：DAW 前端，含 Godot 工程与 VitShell |
+| `Vit_DAW_Edu_1.2.0_source-tracktion-engine_f1c55ca61.zip` | 对应源码：Tracktion Engine 与 JUCE |
+| `Vit_DAW_Edu_1.2.0_LICENSES.zip` | 许可全文、第三方声明与依赖清单 |
+| `SHA256SUMS.txt` | 以上各个文件的 SHA256 |
+
+安装包的 SHA256：`63135a94d2b0c85cd5912390c25b1e4da37223b8c2c6f450ad79a6eb179806d8`
+
+下载后请核对：
+
+```powershell
+Get-FileHash .\Vit_DAW_Edu_1.2_Setup.exe -Algorithm SHA256
+```
+
+## 许可与源代码
+
+Vit DAW 按 [AGPL-3.0-or-later](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/blob/main/LICENSE) 授权。本版本的对应源码是上表中的三份归档，分别对应主仓提交 `eacaacad5`、DAW 前端提交 `f3b410c` 和 Tracktion Engine 上游提交 `f1c55ca61`（内含 JUCE 8）。安装包里的第三方组件遵循各自的许可，见[第三方声明](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/blob/main/THIRD_PARTY_NOTICES.md)。
 
 ## 版本信息
 
 | | |
 |---|---|
 | 版本 | 1.2（安装器 `Vit_DAW_Edu_1.2_Setup.exe`） |
-| 安装包大小 | 1,030,247,470 字节（约 982 MiB） |
-| SHA256 | `63135a94d2b0c85cd5912390c25b1e4da37223b8c2c6f450ad79a6eb179806d8` |
 | 构建基线 | 主仓提交 `eacaacad5`（2026-12-06），DAW 前端提交 `f3b410c` |
-
-下载后请核对 SHA256：
-
-```powershell
-Get-FileHash .\Vit_DAW_Edu_1.2_Setup.exe -Algorithm SHA256
-```
 
 ## 系统要求
 
@@ -33,7 +48,7 @@ Get-FileHash .\Vit_DAW_Edu_1.2_Setup.exe -Algorithm SHA256
 
 ## 安装与启动
 
-见[快速上手](quickstart.zh-CN.md)。
+见[快速上手](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/blob/main/docs/quickstart.zh-CN.md)。
 
 ## 需要自行配置的部分
 
@@ -58,7 +73,7 @@ Get-FileHash .\Vit_DAW_Edu_1.2_Setup.exe -Algorithm SHA256
 
 ## 验证情况
 
-以下为发布前的验证记录，如实列出已覆盖和未覆盖的部分。
+如实列出已覆盖和未覆盖的部分。
 
 **已通过**
 
