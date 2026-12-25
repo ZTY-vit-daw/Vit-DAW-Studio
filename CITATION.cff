@@ -1,0 +1,28 @@
+# 引用元数据。署名、版本号、发布日期与许可由作者确认后生效。
+cff-version: 1.2.0
+message: >-
+  If you use Vit DAW in your work, please cite it using the
+  metadata from this file.
+title: "Vit DAW"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Tongyue"
+    affiliation: "Sichuan Conservatory of Music"
+repository-code: "https://github.com/ZTY-vit-daw/Vit-DAW-Studio"
+abstract: >-
+  Vit DAW is an AI digital audio workstation in which the agent and
+  the graphical workbench share one audio engine. The creator states
+  a direction in musical terms; the agent reads the project state,
+  proposes a plan with reasons, acts after confirmation, and reads
+  the result back from the engine.
+keywords:
+  - "digital audio workstation"
+  - "AI agent"
+  - "music production"
+  - "human-AI collaboration"
+version: "1.2.0"
+# 发布当天填写，格式为 YYYY-MM-DD：
+# date-released:
+# 使用条款确定后填写 SPDX 标识：
+# license:

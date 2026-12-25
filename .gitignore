@@ -1,0 +1,35 @@
+# 安装包、归档与构建产物不进 Git 文件树（安装包走 GitHub Release）
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+
+# 音频、音源与视频：体积大或有权利问题，不入库
+*.wav
+*.mp3
+*.flac
+*.sf2
+*.sf3
+*.mp4
+*.mov
+*.webm
+
+# 用户工程与运行时状态
+*.vit
+.vit_history/
+.vit_agent/
+
+# 本机配置与凭据
+config.json
+genapi_providers.json
+.env
+*.key
+*.pfx
+
+# 编辑器与系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
