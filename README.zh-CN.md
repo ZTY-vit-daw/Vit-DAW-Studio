@@ -144,9 +144,17 @@ Vit 由张彤悦自主设计与开发。张彤悦是四川音乐学院音乐工�
 
 同一份信息也见 [CITATION.cff](CITATION.cff)。
 
+## 源代码
+
+Vit DAW 是自由软件，源码开放。每个发行版本的对应源码以该版本 Release 的附件为准，分三份归档：主仓（智能体、内核、扩展与打包脚本）、DAW 前端、内核依赖 Tracktion Engine 与 JUCE。主仓的开发快照见 [ZTY-vit-daw/Vit-DAW](https://github.com/ZTY-vit-daw/Vit-DAW)，可能滞后于发行版本。
+
 ## 许可
 
-Vit DAW 软件按[使用条款](TERMS-OF-USE.md)提供。安装包与本仓库素材涉及的第三方组件和媒体，遵循各自的许可，见[第三方声明](THIRD_PARTY_NOTICES.md)。
+Vit DAW 按 [GNU Affero 通用公共许可证第 3 版](LICENSE)（AGPL-3.0-or-later）授权。你可以自由使用、修改和再分发，条件是衍生作品沿用同一许可，并提供对应源码。
+
+之所以是 AGPL：内核链接的 JUCE 8 采用 AGPLv3 或商业许可，Tracktion Engine 采用 GPL3 或商业许可，本项目选择其中的开源许可。
+
+安装包里的第三方组件遵循各自的许可，见[第三方声明](THIRD_PARTY_NOTICES.md)。本仓库的文档与图片另按 CC BY-NC-ND 4.0 授权。
 
 ---
 

@@ -146,6 +146,14 @@ Citation details for the thesis 《人工智能数字音频工作站Vit的开发
 
 The same information is in [CITATION.cff](CITATION.cff).
 
+## Source code
+
+Vit DAW is free and open-source software. The corresponding source of each release is attached to that release as three archives: the main repository (agent, audio engine, extensions and packaging scripts), the DAW front end, and the Tracktion Engine / JUCE dependency. A development snapshot of the main repository is at [ZTY-vit-daw/Vit-DAW](https://github.com/ZTY-vit-daw/Vit-DAW) and may lag behind the releases.
+
 ## Licence
 
-The Vit DAW software is provided under the [terms of use](TERMS-OF-USE.md) (Chinese). Third-party components and media included in the installer or in this repository remain under their own licences; see the [third-party notices](THIRD_PARTY_NOTICES.md) (Chinese).
+Vit DAW is licensed under the [GNU Affero General Public License v3](LICENSE) (AGPL-3.0-or-later). You may use, modify and redistribute it freely, provided that derivative works carry the same licence and that you make the corresponding source available.
+
+The licence is AGPL because the audio engine links JUCE 8 (AGPLv3 or commercial) and Tracktion Engine (GPL3 or commercial); this project uses their open-source option.
+
+Third-party components in the installer remain under their own licences; see the [third-party notices](THIRD_PARTY_NOTICES.md) (Chinese). Documentation and images in this repository are licensed under CC BY-NC-ND 4.0.
