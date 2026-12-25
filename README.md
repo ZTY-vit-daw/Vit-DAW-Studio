@@ -40,7 +40,7 @@ In a lesson session (乐局) the agent proposes the first move, and the creator 
 
 [![Start page: the agent opens with a question and three suggested next steps](assets/launcher.png)](assets/launcher.png)
 
-<p align="center"><sub>Start page. Screenshots of the lesson's listening and writing views are still to be captured.</sub></p>
+<p align="center"><sub>Start page</sub></p>
 
 | | |
 |---|---|
@@ -80,13 +80,7 @@ A readback is there for the creator to check; it is not the authority. In this r
 
 ## Download
 
-**Vit DAW Edu 1.2** · Windows x64
-
-| | |
-|---|---|
-| Installer | `Vit_DAW_Edu_1.2_Setup.exe` (1,030,247,470 bytes, about 982 MiB) |
-| SHA256 | `63135a94d2b0c85cd5912390c25b1e4da37223b8c2c6f450ad79a6eb179806d8` |
-| Download | [GitHub Release v1.2.0](https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0) |
+The Windows x64 installer of **Vit DAW Edu 1.2** has not been released publicly yet.
 
 - **System requirements:** Windows 10 (1809 or later) or Windows 11, x64. Installing and uninstalling need administrator rights.
 - **Bundled:** the "Melody writing" lesson, an example project, the Godot runtime and bundled sound sources. Godot does not need to be installed separately.
@@ -142,18 +136,15 @@ The thesis gives three design contributions:
 
 Software:
 
-> 张彤悦. Vit DAW: 版本 1.2.0[CP/OL]. https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0
+> 张彤悦. Vit DAW[CP/OL]. https://github.com/ZTY-vit-daw/Vit-DAW-Studio
 
-Thesis:
-
-> 张彤悦. 人工智能数字音频工作站Vit的开发实践[D]. 成都: 四川音乐学院, (year to be confirmed).
+Citation details for the thesis 《人工智能数字音频工作站Vit的开发实践》 will be added once it is finalised.
 
 ```bibtex
 @software{zhang_vit_daw,
   author  = {Zhang, Tongyue},
   title   = {Vit DAW},
-  version = {1.2.0},
-  url     = {https://github.com/ZTY-vit-daw/Vit-DAW-Studio/releases/tag/v1.2.0}
+  url     = {https://github.com/ZTY-vit-daw/Vit-DAW-Studio}
 }
 ```
 

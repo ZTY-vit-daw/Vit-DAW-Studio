@@ -1,6 +1,6 @@
 # 第三方声明
 
-> **状态：草案。** 以下条目根据 1.2 版安装包的随包说明整理，尚未逐项核对许可原文，也没有补全全部依赖。发布前需要补全。
+> 本清单根据 1.2 版安装包的随包说明整理，尚未逐项核对许可原文，也没有补全全部依赖。完整清单将随安装包的发布补全。
 
 Vit DAW 包含以下第三方组件。各组件的著作权归其权利人所有，并按各自的许可提供。
 
@@ -19,7 +19,7 @@ Vit DAW 包含以下第三方组件。各组件的著作权归其权利人所有
 | Godot | 4.6.1 | MIT | `tools\godot\` |
 | Juicy SF | 3.1.0 | GPL-3.0 | `resources\vst3\juicysfplugin.vst3` |
 | GeneralUser GS | 2.0.3 | GeneralUser GS License v2.0 | `resources\soundfonts\GeneralUser-GS.sf2` |
-| Surge XT | 【待核对版本】 | GPL-3.0 | 安装器内嵌，仅当机器缺少时安装 |
+| Surge XT | — | GPL-3.0 | 安装器内嵌，仅当机器缺少时安装 |
 | Microsoft Edge WebView2 Runtime | 【随安装器】 | Microsoft 可再分发条款 | 安装器内嵌 |
 | Microsoft Visual C++ 2015–2022 x64 运行库 | 【随安装器】 | Microsoft 可再分发条款 | 安装器内嵌 |
 

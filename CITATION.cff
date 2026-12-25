@@ -21,7 +21,8 @@ keywords:
   - "AI agent"
   - "music production"
   - "human-AI collaboration"
-version: "1.2.0"
+# 发布时填写，例如 "1.2.0"：
+# version:
 # 发布当天填写，格式为 YYYY-MM-DD：
 # date-released:
 # 使用条款确定后填写 SPDX 标识：
