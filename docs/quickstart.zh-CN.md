@@ -10,7 +10,7 @@
 
 ## 安装
 
-1. 双击 `Vit_DAW_Edu_1.2_Setup.exe`。安装目录可以修改，缺省是 `%LOCALAPPDATA%\Programs\Vit DAW Edu`；可以勾选是否创建桌面图标。
+1. 双击 `Vit_DAW_Edu_1.2_Setup.exe`。安装包没有做代码签名，首次运行时 Windows SmartScreen 可能提示“Windows 已保护你的电脑”，点“更多信息”，再点“仍要运行”。安装目录可以修改，缺省是 `%LOCALAPPDATA%\Programs\Vit DAW Edu`；可以勾选是否创建桌面图标。
 2. 安装器会检测并补装缺少的依赖：VC++ 2015–2022 x64 运行库、Microsoft Edge WebView2 Runtime、Surge XT VST3。已安装的会跳过。
 3. 如果装过更早的 Vit DAW Edu 版本，先卸载再装 1.2。
 
